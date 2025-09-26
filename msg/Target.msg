@@ -1,0 +1,10 @@
+uint32 id
+float32 u_norm
+float32 v_norm
+float32 confidence
+float32 x_m
+float32 y_m
+float32 z_m
+string class_label
+string color_label
+string qr_code_data

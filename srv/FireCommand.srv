@@ -1,0 +1,6 @@
+uint32 duration_ms
+uint8  power_percent
+string safety_token
+---
+bool   accepted
+string message
